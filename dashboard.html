@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EHS Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="dashboard-page">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h1>EHS</h1>
+            <p>LANDSCAPING ADMIN</p>
+        </div>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#enquiries">Quote Requests</a>
+            <a href="#bookings">Site Visits</a>
+            <a href="#projects">Projects</a>
+        </nav>
+
+        <form action="/api/admin/logout" method="POST">
+            <button type="submit" class="logout-button">Sign Out</button>
+        </form>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>Dashboard Overview</h2>
+                <p>Welcome to EHS Landscaping administration.</p>
+            </div>
+            <span>Administrator</span>
+        </header>
+
+        <section id="overview" class="dashboard-cards">
+            <article class="dashboard-card">
+                <h3>Total Enquiries</h3>
+                <p id="total-enquiries">—</p>
+            </article>
+
+            <article class="dashboard-card">
+                <h3>Site Visit Requests</h3>
+                <p id="total-bookings">—</p>
+            </article>
+
+            <article class="dashboard-card">
+                <h3>Total Projects</h3>
+                <p id="total-projects">—</p>
+            </article>
+        </section>
+
+        <section id="enquiries" class="dashboard-section">
+            <h2>Customer Quote Requests</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Phone</th>
+                            <th>Service</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="enquiries-list">
+                        <tr><td colspan="4">Loading enquiries...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="bookings" class="dashboard-section">
+            <h2>Site Visit Bookings</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Phone</th>
+                            <th>Preferred Day</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookings-list">
+                        <tr><td colspan="4">Loading bookings...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects" class="dashboard-section">
+            <h2>Project Management</h2>
+            <p>Project management tools will appear here.</p>
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
